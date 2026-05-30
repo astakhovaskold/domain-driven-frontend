@@ -6,7 +6,26 @@ export default defineConfig({
   lang: 'en-US',
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
-    ['meta', { name: 'theme-color', content: '#D9483F' }]
+    ['meta', { name: 'theme-color', content: '#D9483F' }],
+    ['meta', { property: 'og:title', content: 'Domain Driven Frontend' }],
+    [
+      'meta',
+      {
+        property: 'og:description',
+        content: 'Architecture standard for enterprise frontend applications'
+      }
+    ],
+    ['meta', { property: 'og:image', content: '/thumbnail.png' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+    ['meta', { name: 'twitter:title', content: 'Domain Driven Frontend' }],
+    [
+      'meta',
+      {
+        name: 'twitter:description',
+        content: 'Architecture standard for enterprise frontend applications'
+      }
+    ],
+    ['meta', { name: 'twitter:image', content: '/thumbnail.png' }]
   ],
   cleanUrls: true,
   lastUpdated: true,

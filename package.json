@@ -1,5 +1,5 @@
 {
-  "name": "domain-driven-frontend-docs",
+  "name": "domain-driven-frontend",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -10,5 +10,10 @@
   },
   "devDependencies": {
     "vitepress": "^1.6.4"
+  },
+  "author": {
+    "name": "Askold Astakhov",
+    "email": "astakhovaskold@gmail.com",
+    "url": ""
   }
 }
