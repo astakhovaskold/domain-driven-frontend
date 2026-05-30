@@ -11,7 +11,7 @@ hero:
       link: /ru/principles
     - theme: alt
       text: English version
-      link: /en/
+      link: /
 
 features:
   - title: Сначала принципы

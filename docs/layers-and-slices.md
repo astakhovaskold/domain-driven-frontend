@@ -74,7 +74,7 @@ Constants, formatters, small helpers and local utilities. If the code expresses 
 
 ### `tests` - slice-level tests
 
-Integration tests, component tests and scenario tests. See [Testing](./testing.md).
+Integration tests, component tests and scenario tests. See [Testing](testing.md).
 
 ## Code promotion rules
 

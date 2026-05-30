@@ -3,21 +3,21 @@ layout: home
 
 hero:
   name: Domain Driven Frontend
-  text: Architecture documentation
-  tagline: Domain-oriented frontend architecture for enterprise applications.
+  text: English documentation
+  tagline: Domain-oriented frontend architecture standard for enterprise applications.
   actions:
     - theme: brand
-      text: English version
-      link: /en/
+      text: Start reading
+      link: /principles
     - theme: alt
       text: Русская версия
       link: /ru/
 
 features:
-  - title: Domain-first structure
-    details: Architecture is organized around domains, not isolated feature folders.
-  - title: Explicit dependencies
-    details: Layers and slices have clear dependency rules and public APIs.
-  - title: Scalable documentation
-    details: VitePress project ready for local development, build, and deployment.
+  - title: Principles first
+    details: Start with architecture decisions and the reasoning behind them.
+  - title: Clear project structure
+    details: Move from principles to layers, slices, APIs, and testing rules.
+  - title: Ready to scale
+    details: The documentation covers growth from isolated slices to micro-frontends.
 ---

@@ -13,8 +13,7 @@ Documentation repository for the **Domain Driven Frontend** architecture standar
 This project describes a domain-oriented approach to frontend architecture for enterprise applications. It focuses on domain isolation, explicit dependency rules, predictable project structure, testable business logic outside UI where possible, and a codebase that can scale from isolated slices to larger modules and micro-frontend boundaries.
 
 The documentation is built with VitePress and published as a bilingual site:
-- `/` shared landing page
-- `/en/` English documentation
+- `/` English documentation
 - `/ru/` Russian documentation
 
 ## What This Repository Contains
@@ -83,8 +82,7 @@ deploy/
 
 ## Language Structure
 
-- `/` is the shared landing page
-- `/en/` is the primary English documentation entry
+- `/` is the primary English documentation entry
 - `/ru/` is the Russian documentation entry
 - the site uses the built-in VitePress language switcher
 

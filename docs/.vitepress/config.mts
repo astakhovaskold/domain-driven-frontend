@@ -31,25 +31,25 @@ export default defineConfig({
   lastUpdated: true,
   metaChunk: true,
   locales: {
-    en: {
+    root: {
       label: 'English',
       lang: 'en-US',
       title: 'Domain Driven Frontend',
       description: 'Architecture standard for enterprise frontend applications',
-      link: '/en/',
+      link: '/',
       themeConfig: {
         sidebar: [
           {
             text: 'Domain Driven Frontend',
             items: [
-              { text: 'Introduction', link: '/en/' },
-              { text: '1. Principles and philosophy', link: '/en/principles' },
-              { text: '2. Project structure', link: '/en/project-structure' },
-              { text: '3. Layers and slices', link: '/en/layers-and-slices' },
-              { text: '4. API and CRUD', link: '/en/api-and-crud' },
-              { text: '5. Testing', link: '/en/testing' },
-              { text: '6. Slice examples', link: '/en/slice-examples' },
-              { text: '7. Path to micro-frontends', link: '/en/micro-frontends' }
+              { text: 'Introduction', link: '/' },
+              { text: '1. Principles and philosophy', link: '/principles' },
+              { text: '2. Project structure', link: '/project-structure' },
+              { text: '3. Layers and slices', link: '/layers-and-slices' },
+              { text: '4. API and CRUD', link: '/api-and-crud' },
+              { text: '5. Testing', link: '/testing' },
+              { text: '6. Slice examples', link: '/slice-examples' },
+              { text: '7. Path to micro-frontends', link: '/micro-frontends' }
             ]
           }
         ],
