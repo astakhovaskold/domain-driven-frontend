@@ -4,6 +4,10 @@ export default defineConfig({
   title: 'Domain Driven Frontend',
   description: 'Architecture standard for enterprise frontend applications',
   lang: 'en-US',
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
+    ['meta', { name: 'theme-color', content: '#D9483F' }]
+  ],
   cleanUrls: true,
   lastUpdated: true,
   metaChunk: true,

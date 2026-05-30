@@ -1,4 +1,98 @@
-<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="40" height="40" rx="10" fill="#7C3AED"/>
-  <path d="M10 12h20v4H15v4h12v4H15v4h15v4H10V12z" fill="white"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Domain Driven Frontend logo mark</title>
+  <desc id="desc">Terracotta microchip-inspired logo with geometric accents, domain blocks and modular boundaries.</desc>
+
+  <defs>
+    <linearGradient id="chipGradient" x1="220" y1="180" x2="820" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E1574F"/>
+      <stop offset="1" stop-color="#D9483F"/>
+    </linearGradient>
+
+    <linearGradient id="panelGradient" x1="330" y1="320" x2="700" y2="690" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DB5048"/>
+      <stop offset="1" stop-color="#D9443B"/>
+    </linearGradient>
+
+    <clipPath id="innerClip">
+      <rect x="332" y="342" width="360" height="320" rx="5"/>
+    </clipPath>
+
+    <filter id="softInset" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#A7332E" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- surrounding accents -->
+  <g fill="#D94D44" opacity="0.86">
+    <!-- top -->
+    <rect x="502" y="98" width="20" height="20" rx="1"/>
+    <rect x="502" y="132" width="20" height="20" rx="1"/>
+    <rect x="502" y="166" width="20" height="20" rx="1"/>
+    <rect x="493" y="214" width="38" height="38" transform="rotate(45 512 233)"/>
+
+    <!-- bottom -->
+    <rect x="502" y="906" width="20" height="20" rx="1"/>
+    <rect x="502" y="872" width="20" height="20" rx="1"/>
+    <rect x="502" y="838" width="20" height="20" rx="1"/>
+    <rect x="493" y="772" width="38" height="38" transform="rotate(45 512 791)"/>
+
+    <!-- left -->
+    <rect x="73" y="502" width="20" height="20" rx="1"/>
+    <rect x="107" y="502" width="20" height="20" rx="1"/>
+    <rect x="141" y="502" width="20" height="20" rx="1"/>
+    <rect x="191" y="493" width="38" height="38" transform="rotate(45 210 512)"/>
+
+    <!-- right -->
+    <rect x="931" y="502" width="20" height="20" rx="1"/>
+    <rect x="897" y="502" width="20" height="20" rx="1"/>
+    <rect x="863" y="502" width="20" height="20" rx="1"/>
+    <rect x="795" y="493" width="38" height="38" transform="rotate(45 814 512)"/>
+  </g>
+
+  <!-- chip pins -->
+  <g fill="url(#chipGradient)">
+    <!-- top pins -->
+    <rect x="342" y="196" width="42" height="90" rx="4"/>
+    <rect x="640" y="196" width="42" height="90" rx="4"/>
+    <!-- bottom pins -->
+    <rect x="342" y="738" width="42" height="90" rx="4"/>
+    <rect x="640" y="738" width="42" height="90" rx="4"/>
+    <!-- left pins -->
+    <rect x="202" y="332" width="120" height="42" rx="4"/>
+    <rect x="202" y="492" width="120" height="42" rx="4"/>
+    <rect x="202" y="652" width="120" height="42" rx="4"/>
+    <!-- right pins -->
+    <rect x="702" y="332" width="120" height="42" rx="4"/>
+    <rect x="702" y="492" width="120" height="42" rx="4"/>
+    <rect x="702" y="652" width="120" height="42" rx="4"/>
+  </g>
+
+  <!-- outer chip body -->
+  <rect x="274" y="274" width="476" height="476" rx="42" fill="url(#chipGradient)" filter="url(#softInset)"/>
+
+  <!-- white frame -->
+  <rect x="316" y="316" width="392" height="392" rx="10" fill="#FFFFFF"/>
+
+  <!-- inner panel -->
+  <g clip-path="url(#innerClip)">
+    <rect x="332" y="342" width="360" height="320" rx="5" fill="url(#panelGradient)"/>
+
+    <!-- lower-left domain arc -->
+    <path d="M332 492C431.411 492 512 572.589 512 672H332V492Z" fill="#EA756B" opacity="0.52"/>
+
+    <!-- lower-right modular blocks -->
+    <rect x="562" y="492" width="130" height="88" fill="#F08A7E" opacity="0.38"/>
+    <rect x="514" y="580" width="178" height="82" fill="#EA756B" opacity="0.42"/>
+    <rect x="562" y="580" width="130" height="82" fill="#C93E36" opacity="0.28"/>
+
+    <!-- subtle vertical domain boundary -->
+    <rect x="511" y="342" width="2" height="320" fill="#FFFFFF" opacity="0.05"/>
+  </g>
+
+  <!-- status dot -->
+  <circle cx="398" cy="408" r="31" fill="#FFFFFF"/>
+
+  <!-- tiny optical correction highlights -->
+  <rect x="274" y="274" width="476" height="476" rx="42" stroke="#C73F38" stroke-opacity="0.12" stroke-width="2"/>
 </svg>
