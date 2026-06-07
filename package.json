@@ -15,5 +15,8 @@
     "name": "Askold Astakhov",
     "email": "astakhovaskold@gmail.com",
     "url": "https://aastakhov.com"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
   }
 }
